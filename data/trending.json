@@ -1,496 +1,442 @@
 {
   "today": {
     "period": "Today",
-    "scrapedAt": "2026-12-08T19:53:47.151Z",
+    "scrapedAt": "2026-12-09T22:56:23.304Z",
     "repos": [
       {
         "rank": 1,
-        "name": "ChromeDevTools/chrome-devtools-mcp",
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "description": "Chrome DevTools for coding agents",
-        "stars": 62165,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:47.136Z"
-      },
-      {
-        "rank": 2,
-        "name": "helm/helm",
-        "url": "https://github.com/helm/helm",
-        "description": "The Kubernetes Package Manager",
-        "stars": 30696,
-        "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.137Z"
-      },
-      {
-        "rank": 3,
-        "name": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "stars": 9890,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:47.138Z"
-      },
-      {
-        "rank": 4,
-        "name": "ruvnet/ruflo",
-        "url": "https://github.com/ruvnet/ruflo",
-        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-        "stars": 83329,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:47.139Z"
-      },
-      {
-        "rank": 5,
-        "name": "prettier/prettier",
-        "url": "https://github.com/prettier/prettier",
-        "description": "Prettier is an opinionated code formatter.",
-        "stars": 52617,
-        "language": "JavaScript",
-        "scrapeTime": "2026-12-08T19:53:47.140Z"
-      },
-      {
-        "rank": 6,
-        "name": "fluxcd/flux2",
-        "url": "https://github.com/fluxcd/flux2",
-        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-        "stars": 8657,
-        "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.141Z"
-      },
-      {
-        "rank": 7,
-        "name": "rohitg00/ai-engineering-from-scratch",
-        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "stars": 82325,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:47.141Z"
-      },
-      {
-        "rank": 8,
-        "name": "thesysdev/openui",
-        "url": "https://github.com/thesysdev/openui",
-        "description": "The Open Standard for Generative UI",
-        "stars": 21407,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:47.141Z"
-      },
-      {
-        "rank": 9,
-        "name": "elastic/elasticsearch",
-        "url": "https://github.com/elastic/elasticsearch",
-        "description": "Free and Open Source, Distributed, RESTful Search Engine",
-        "stars": 79063,
-        "language": "Java",
-        "scrapeTime": "2026-12-08T19:53:47.142Z"
-      },
-      {
-        "rank": 10,
-        "name": "nodejs/node",
-        "url": "https://github.com/nodejs/node",
-        "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-        "stars": 123720,
-        "language": "JavaScript",
-        "scrapeTime": "2026-12-08T19:53:47.142Z"
-      },
-      {
-        "rank": 11,
         "name": "magnitudedev/magnitude",
         "url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "stars": 12880,
+        "stars": 14703,
         "language": "Rust",
-        "scrapeTime": "2026-12-08T19:53:47.142Z"
+        "scrapeTime": "2026-12-09T22:56:23.300Z"
       },
       {
-        "rank": 12,
+        "rank": 2,
         "name": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
-        "stars": 9110,
+        "stars": 9884,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:47.142Z"
+        "scrapeTime": "2026-12-09T22:56:23.301Z"
       },
       {
-        "rank": 13,
+        "rank": 3,
         "name": "unslothai/unsloth",
         "url": "https://github.com/unslothai/unsloth",
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "stars": 82480,
+        "stars": 82842,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:47.143Z"
+        "scrapeTime": "2026-12-09T22:56:23.301Z"
       },
       {
-        "rank": 14,
+        "rank": 4,
+        "name": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "stars": 68317,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:23.302Z"
+      },
+      {
+        "rank": 5,
+        "name": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "stars": 83781,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:23.303Z"
+      },
+      {
+        "rank": 6,
+        "name": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "stars": 35365,
+        "language": "JavaScript",
+        "scrapeTime": "2026-12-09T22:56:23.303Z"
+      },
+      {
+        "rank": 7,
+        "name": "PurpleDoubleD/locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "stars": 6261,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:23.303Z"
+      },
+      {
+        "rank": 8,
+        "name": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "stars": 20565,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:23.303Z"
+      },
+      {
+        "rank": 9,
+        "name": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "stars": 9736,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:23.303Z"
+      },
+      {
+        "rank": 10,
         "name": "rancher/rancher",
         "url": "https://github.com/rancher/rancher",
         "description": "Complete container management platform",
-        "stars": 26184,
+        "stars": 26358,
         "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.143Z"
+        "scrapeTime": "2026-12-09T22:56:23.304Z"
       },
       {
-        "rank": 15,
-        "name": "goharbor/harbor",
-        "url": "https://github.com/goharbor/harbor",
-        "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-        "stars": 29981,
-        "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.144Z"
+        "rank": 11,
+        "name": "XiaomingX/ai-money-maker-handbook",
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "stars": 9650,
+        "language": "CSS",
+        "scrapeTime": "2026-12-09T22:56:23.304Z"
       },
       {
-        "rank": 16,
-        "name": "zeux/meshoptimizer",
-        "url": "https://github.com/zeux/meshoptimizer",
-        "description": "Mesh optimization library that makes meshes smaller and faster to render",
-        "stars": 9277,
-        "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:47.150Z"
-      },
-      {
-        "rank": 17,
-        "name": "jesdga95/basalt",
-        "url": "https://github.com/jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "stars": 4525,
-        "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:47.150Z"
-      },
-      {
-        "rank": 18,
-        "name": "prometheus/prometheus",
-        "url": "https://github.com/prometheus/prometheus",
-        "description": "The Prometheus monitoring system and time series database.",
-        "stars": 68364,
-        "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.151Z"
-      },
-      {
-        "rank": 19,
-        "name": "grafana/loki",
-        "url": "https://github.com/grafana/loki",
-        "description": "Like Prometheus, but for logs.",
-        "stars": 29474,
-        "language": "Go",
-        "scrapeTime": "2026-12-08T19:53:47.151Z"
-      },
-      {
-        "rank": 20,
-        "name": "jackwener/OpenCLI",
-        "url": "https://github.com/jackwener/OpenCLI",
-        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "stars": 32693,
-        "language": "JavaScript",
-        "scrapeTime": "2026-12-08T19:53:47.151Z"
-      },
-      {
-        "rank": 21,
-        "name": "andrewyng/openworker",
-        "url": "https://github.com/andrewyng/openworker",
-        "description": null,
-        "stars": 22112,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:47.151Z"
+        "rank": 12,
+        "name": "elastic/elasticsearch",
+        "url": "https://github.com/elastic/elasticsearch",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "stars": 79204,
+        "language": "Java",
+        "scrapeTime": "2026-12-09T22:56:23.304Z"
       }
     ]
   },
   "weekly": {
     "period": "Weekly",
-    "scrapedAt": "2026-12-08T19:53:48.718Z",
+    "scrapedAt": "2026-12-09T22:56:24.645Z",
     "repos": [
       {
         "rank": 1,
-        "name": "VoltAgent/awesome-design-md",
-        "url": "https://github.com/VoltAgent/awesome-design-md",
-        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "stars": 137432,
-        "language": "Unknown",
-        "scrapeTime": "2026-12-08T19:53:48.714Z"
+        "name": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "stars": 22049,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:24.643Z"
       },
       {
         "rank": 2,
-        "name": "anthropics/formal-math",
-        "url": "https://github.com/anthropics/formal-math",
-        "description": null,
-        "stars": 2306,
-        "language": "Lean",
-        "scrapeTime": "2026-12-08T19:53:48.714Z"
+        "name": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "stars": 138111,
+        "language": "Unknown",
+        "scrapeTime": "2026-12-09T22:56:24.643Z"
       },
       {
         "rank": 3,
-        "name": "p-e-w/heretic",
-        "url": "https://github.com/p-e-w/heretic",
-        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "stars": 46416,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:48.714Z"
+        "name": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "stars": 14703,
+        "language": "Rust",
+        "scrapeTime": "2026-12-09T22:56:24.643Z"
       },
       {
         "rank": 4,
         "name": "jesdga95/basalt",
         "url": "https://github.com/jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "stars": 4525,
+        "stars": 5094,
         "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:48.714Z"
+        "scrapeTime": "2026-12-09T22:56:24.643Z"
       },
       {
         "rank": 5,
-        "name": "stablyai/orca",
-        "url": "https://github.com/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 166176,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:48.715Z"
-      },
-      {
-        "rank": 6,
         "name": "andrewyng/openworker",
         "url": "https://github.com/andrewyng/openworker",
         "description": null,
-        "stars": 22112,
+        "stars": 22519,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:48.715Z"
+        "scrapeTime": "2026-12-09T22:56:24.643Z"
+      },
+      {
+        "rank": 6,
+        "name": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "stars": 58785,
+        "language": "C++",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
       },
       {
         "rank": 7,
-        "name": "magnitudedev/magnitude",
-        "url": "https://github.com/magnitudedev/magnitude",
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "stars": 12880,
-        "language": "Rust",
-        "scrapeTime": "2026-12-08T19:53:48.715Z"
+        "name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "stars": 169280,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
       },
       {
         "rank": 8,
-        "name": "bitcoin/bitcoin",
-        "url": "https://github.com/bitcoin/bitcoin",
-        "description": "Bitcoin Core integration/staging tree",
-        "stars": 92213,
-        "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:48.716Z"
-      },
-      {
-        "rank": 9,
         "name": "jundot/omlx",
         "url": "https://github.com/jundot/omlx",
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "stars": 25138,
+        "stars": 25274,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:48.716Z"
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
+      },
+      {
+        "rank": 9,
+        "name": "bitcoin/bitcoin",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "stars": 92271,
+        "language": "C++",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
       },
       {
         "rank": 10,
-        "name": "mvanhorn/last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-        "stars": 82332,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:48.716Z"
-      },
-      {
-        "rank": 11,
-        "name": "kunkundi/crossdesk",
-        "url": "https://github.com/kunkundi/crossdesk",
-        "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-        "stars": 12728,
-        "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:48.717Z"
-      },
-      {
-        "rank": 12,
-        "name": "zhouxiaoka/autoclip",
-        "url": "https://github.com/zhouxiaoka/autoclip",
-        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-        "stars": 23323,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:48.717Z"
-      },
-      {
-        "rank": 13,
-        "name": "cursor/plugins",
-        "url": "https://github.com/cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "stars": 22532,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:48.717Z"
-      },
-      {
-        "rank": 14,
-        "name": "cathrynlavery/diagram-design",
-        "url": "https://github.com/cathrynlavery/diagram-design",
-        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "stars": 80744,
-        "language": "HTML",
-        "scrapeTime": "2026-12-08T19:53:48.718Z"
-      },
-      {
-        "rank": 15,
         "name": "Infisical/infisical",
         "url": "https://github.com/Infisical/infisical",
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 33343,
+        "stars": 33509,
         "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:48.718Z"
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
+      },
+      {
+        "rank": 11,
+        "name": "anthropics/formal-math",
+        "url": "https://github.com/anthropics/formal-math",
+        "description": null,
+        "stars": 2372,
+        "language": "Lean",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
+      },
+      {
+        "rank": 12,
+        "name": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "stars": 22744,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
+      },
+      {
+        "rank": 13,
+        "name": "ArnasDon/wacrm",
+        "url": "https://github.com/ArnasDon/wacrm",
+        "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "stars": 4083,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:24.644Z"
+      },
+      {
+        "rank": 14,
+        "name": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "stars": 106858,
+        "language": "JavaScript",
+        "scrapeTime": "2026-12-09T22:56:24.645Z"
+      },
+      {
+        "rank": 15,
+        "name": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "stars": 82810,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:24.645Z"
+      },
+      {
+        "rank": 16,
+        "name": "figma/mcp-server-guide",
+        "url": "https://github.com/figma/mcp-server-guide",
+        "description": "A guide on how to use the Figma MCP server",
+        "stars": 2525,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:24.645Z"
+      },
+      {
+        "rank": 17,
+        "name": "Asymptote-Labs/agent-beacon",
+        "url": "https://github.com/Asymptote-Labs/agent-beacon",
+        "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+        "stars": 4342,
+        "language": "Go",
+        "scrapeTime": "2026-12-09T22:56:24.645Z"
+      },
+      {
+        "rank": 18,
+        "name": "kunkundi/crossdesk",
+        "url": "https://github.com/kunkundi/crossdesk",
+        "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+        "stars": 13063,
+        "language": "C++",
+        "scrapeTime": "2026-12-09T22:56:24.645Z"
       }
     ]
   },
   "monthly": {
     "period": "Monthly",
-    "scrapedAt": "2026-12-08T19:53:50.289Z",
+    "scrapedAt": "2026-12-09T22:56:26.061Z",
     "repos": [
       {
         "rank": 1,
         "name": "elementalsouls/Claude-BugHunter",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "stars": 36683,
+        "stars": 37020,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.286Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
         "rank": 2,
         "name": "google-labs-code/stitch-skills",
         "url": "https://github.com/google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "stars": 17367,
+        "stars": 17561,
         "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:50.286Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
         "rank": 3,
         "name": "backnotprop/plannotator",
         "url": "https://github.com/backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-        "stars": 16954,
+        "stars": 17051,
         "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
         "rank": 4,
         "name": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-        "stars": 82332,
+        "stars": 82810,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
         "rank": 5,
-        "name": "anthropics/skills",
-        "url": "https://github.com/anthropics/skills",
-        "description": "Public repository for Agent Skills",
-        "stars": 205858,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
-      },
-      {
-        "rank": 6,
         "name": "HKUDS/CLI-Anything",
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "stars": 71962,
+        "stars": 72219,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "p-e-w/heretic",
         "url": "https://github.com/p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "stars": 46416,
+        "stars": 46563,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
-        "rank": 8,
-        "name": "meta/astryx",
-        "url": "https://github.com/meta/astryx",
-        "description": "An open source design system that's fully customizable and agent ready",
-        "stars": 35541,
-        "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:50.287Z"
-      },
-      {
-        "rank": 9,
+        "rank": 7,
         "name": "kajisho5/ffmpeg-skill",
         "url": "https://github.com/kajisho5/ffmpeg-skill",
         "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-        "stars": 15185,
+        "stars": 15487,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "scrapeTime": "2026-12-09T22:56:26.059Z"
       },
       {
-        "rank": 10,
+        "rank": 8,
+        "name": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "description": "Public repository for Agent Skills",
+        "stars": 206360,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
+      },
+      {
+        "rank": 9,
         "name": "pingdotgg/t3code",
         "url": "https://github.com/pingdotgg/t3code",
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-        "stars": 93391,
+        "stars": 94634,
         "language": "TypeScript",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "tradermonty/claude-trading-skills",
         "url": "https://github.com/tradermonty/claude-trading-skills",
         "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-        "stars": 10268,
+        "stars": 10402,
         "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
+      },
+      {
+        "rank": 11,
+        "name": "meta/astryx",
+        "url": "https://github.com/meta/astryx",
+        "description": "An open source design system that's fully customizable and agent ready",
+        "stars": 35751,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
         "rank": 12,
-        "name": "ZhuLinsen/daily_stock_analysis",
-        "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-        "stars": 76864,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "stars": 335467,
+        "language": "Shell",
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
         "rank": 13,
         "name": "obsidianmd/obsidian-skills",
         "url": "https://github.com/obsidianmd/obsidian-skills",
         "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-        "stars": 57362,
+        "stars": 57649,
         "language": "Shell",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
         "rank": 14,
-        "name": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 334953,
-        "language": "Shell",
-        "scrapeTime": "2026-12-08T19:53:50.288Z"
+        "name": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "stars": 76283,
+        "language": "Python",
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
         "rank": 15,
         "name": "LadybirdBrowser/ladybird",
         "url": "https://github.com/LadybirdBrowser/ladybird",
         "description": "Truly independent web browser",
-        "stars": 71049,
+        "stars": 71203,
         "language": "Rust",
-        "scrapeTime": "2026-12-08T19:53:50.289Z"
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
       },
       {
         "rank": 16,
-        "name": "jingyaogong/minimind",
-        "url": "https://github.com/jingyaogong/minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "stars": 76090,
-        "language": "Python",
-        "scrapeTime": "2026-12-08T19:53:50.289Z"
-      },
-      {
-        "rank": 17,
         "name": "ggml-org/llama.cpp",
         "url": "https://github.com/ggml-org/llama.cpp",
         "description": "LLM inference in C/C++",
-        "stars": 138247,
+        "stars": 138420,
         "language": "C++",
-        "scrapeTime": "2026-12-08T19:53:50.289Z"
+        "scrapeTime": "2026-12-09T22:56:26.060Z"
+      },
+      {
+        "rank": 17,
+        "name": "nightly-labs/openbot",
+        "url": "https://github.com/nightly-labs/openbot",
+        "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+        "stars": 15736,
+        "language": "TypeScript",
+        "scrapeTime": "2026-12-09T22:56:26.061Z"
       }
     ]
   }
